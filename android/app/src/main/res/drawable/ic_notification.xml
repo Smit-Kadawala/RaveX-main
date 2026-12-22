@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome RaveX "X" for the status bar and notification header (Android tints it). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M2.5,2.5h5.6l3.9,5.9l3.9,-5.9h5.6l-6.7,9.5l6.7,9.5h-5.6l-3.9,-5.9l-3.9,5.9H2.5l6.7,-9.5z" />
+</vector>

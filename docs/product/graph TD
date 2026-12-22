@@ -1,0 +1,23 @@
+graph TD
+
+A[User Opens RaveX]
+
+A --> B[Discover Events]
+A --> C[Join Tribes]
+A --> D[Follow Creators]
+A --> E[Purchase Tickets]
+A --> F[Chat with Friends]
+
+B --> G[Attend Event]
+
+G --> H[Check In]
+
+H --> I[Passport Stamp]
+
+I --> J[Rewards]
+
+J --> K[Share Experience]
+
+K --> L[Community Growth]
+
+L --> M[Better AI Recommendations]

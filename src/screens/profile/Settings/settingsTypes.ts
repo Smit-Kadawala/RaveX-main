@@ -1,0 +1,17 @@
+export type SettingsPage =
+  | 'main'
+  | 'notifications'
+  | 'preferences'
+  | 'genres'
+  | 'artists'
+  | 'privacy'
+  | 'blocked'
+  | 'location'
+  | 'help'
+  | 'safety'
+  | 'reportSafety'
+  | 'childSafety'
+  | 'about'
+  | 'account'
+  | 'sessions'
+  | 'logout';

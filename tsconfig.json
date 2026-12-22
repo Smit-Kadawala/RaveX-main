@@ -1,0 +1,21 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "types": ["jest"],
+    "baseUrl": ".",
+    "paths": {
+      "$api": ["src/shared/api"],
+      "$api/*": ["src/shared/api/*"],
+      "$analytics": ["src/shared/analytics"],
+      "$analytics/*": ["src/shared/analytics/*"],
+      "$components/*": ["src/components/*"],
+      "$constants": ["src/shared/constants"],
+      "$provider/*": ["src/shared/provider/*"],
+      "$storage": ["src/shared/storage"],
+      "$theme/*": ["src/theme/*"],
+      "$zustand/*": ["src/zustand/*"]
+    }
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["**/node_modules", "**/Pods"]
+}
